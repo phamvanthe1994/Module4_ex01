@@ -1,0 +1,20 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    margin-top: 10px;
+    margin-left: 30px;
+}
+
+table tr th {
+    background-color: greenyellow;
+    width: auto;
+}
+
